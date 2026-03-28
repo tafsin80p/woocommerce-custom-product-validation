@@ -1,0 +1,18 @@
+{
+    "name": "custom-product-validation/custom-product-validation",
+    "description": "Custom Product Validation WordPress plugin - PDF print support",
+    "type": "project",
+    "require": {
+        "php": ">=7.2",
+        "dompdf/dompdf": "^3.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "dompdf/dompdf": true
+        }
+    },
+    "autoload": {
+        "classmap": []
+    }
+}
